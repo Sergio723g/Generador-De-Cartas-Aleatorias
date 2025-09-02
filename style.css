@@ -1,0 +1,32 @@
+body{
+    background-color: green;
+}
+
+#card {
+  background: white;
+  border-radius: 30px;
+  margin: auto;
+  width: 450px;
+  height: 650px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.top {
+  align-self: start;
+  margin: 0 0 0 20px;
+}
+
+.symbol {
+  align-self: center;
+  font-size: 280px;
+}
+
+.bottom {
+  align-self: end;
+  margin: 0 20px 0 0;
+}
+
+.value{
+  font-size: 100px;
+}
